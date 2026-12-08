@@ -60,6 +60,15 @@
         margin-bottom: var(--space-6);
       }
 
+      .link-group__heading {
+        font-family: var(--font-title);
+        font-weight: 700;
+        font-size: var(--fs-small);
+        color: var(--ink-soft);
+        text-align: left;
+        margin: 0 0 var(--space-2);
+      }
+
       .profile-card__links {
         display: flex;
         flex-direction: column;
@@ -191,24 +200,38 @@
         <div class="profile-card__header">
             <img src="img/K3M35705.jpg" alt="Profile Picture" class="profile-card__image" />
             <h1 class="profile-card__name">中田歩希</h1>
-            <p class="profile-card__title">Formeet 代表</p>
+            <p class="profile-card__title">合同会社Formeet 代表<br>Yotsuya Campus Club 代表</p>
         </div>
+        <h2 class="link-group__heading">Formeet</h2>
         <div class="profile-card__links">
-            <a class="contact-link contact-link--primary" href="mailto:info@formeet.jp">
-              <img src="img/メールアイコン.png" alt="" class="contact-link__icon" />
+          <a class="contact-link contact-link--primary" href="mailto:info@formeet.jp">
+            <img src="img/メールアイコン.png" alt="" class="contact-link__icon" />
             <span>メールを送る</span>
-            </a>
-
+          </a>
           <a class="contact-link contact-link--secondary" href="https://www.instagram.com/formeet_nakata/" target="_blank" rel="noopener">
             <img src="img/Instagram_Glyph_Gradient.png" alt="" class="contact-link__icon" />
             <span>Instagram</span>
           </a>
+        </div>
 
+        <h2 class="link-group__heading">Yotsuya Campus Club</h2>
+        <div class="profile-card__links">
+          <a class="contact-link contact-link--secondary" href="mailto:info@yotsuya-campus-club.jp">
+            <img src="img/メールアイコン.png" alt="" class="contact-link__icon" />
+            <span>メールを送る</span>
+          </a>
+          <a class="contact-link contact-link--secondary" href="https://www.instagram.com/campusclub_yotsuya/" target="_blank" rel="noopener">
+            <img src="img/Instagram_Glyph_Gradient.png" alt="" class="contact-link__icon" />
+            <span>Instagram</span>
+          </a>
+        </div>
+
+        <h2 class="link-group__heading">中田歩希</h2>
+        <div class="profile-card__links">
           <a class="contact-link contact-link--secondary" href="https://www.facebook.com/profile.php?id=100052421835228" target="_blank" rel="noopener">
             <img src="img/Facebook_Logo_Primary.png" alt="" class="contact-link__icon" />
             <span>Facebook</span>
           </a>
-
           <a class="contact-link contact-link--secondary" href="https://torisetsu-ayuki.pages.dev/" target="_blank" rel="noopener">
             <span>あゆきのトリセツを見る</span>
           </a>
